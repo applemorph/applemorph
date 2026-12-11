@@ -33,7 +33,7 @@ be kind to me and especially my friends , that's all
 
 <img width="300" src="https://static.wikia.nocookie.net/ensemble-stars/images/f/f4/Ibara_Saegusa_Bkubstars.png/revision/latest?cb=20210524093454" alt="divider">
 
-## mandantory subaiba collection 
+## mandatory subaiba collection ( with credits )
 <img width="120" src="https://pbs.twimg.com/media/GGY9OJmaUAAvcQG?format=jpg&name=large" alt="by lee">
 <img width="120" src="https://pbs.twimg.com/media/HZO_UECaQAIcdA0?format=jpg&name=large" alt="by lee"> 
 <img width="120" src="https://pbs.twimg.com/media/HZO_U17acAAOSVc?format=jpg&name=medium" alt="by livaleyy">
