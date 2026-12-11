@@ -1,11 +1,50 @@
-### my name's apple
+<div align="center">
 
-usually it/its or name pref , my pronouns change daily so follow this to make it easier .. c+h super duper enc !! and i don't mind if its for ships or duos unless it's weird , keep in mind that i'm 19 + rp dniuid / dniuf still
+<img width="500" src="https://static.wikia.nocookie.net/ensemble-stars/images/6/64/Eden_DREAM_LIVE_10th_Tour_PC.png/revision/latest/scale-to-width-down/1000?cb=20260111042039)" alt="banner">
 
-i tend to get attached to my newly made ponies , random fact
+### hi hi ^w^ !!
 
-into enstars , orv , project moon currently , if you want to talk to me abt them !
+**apple / ajax . any / all / ask  . 19 / 07**  
+*ponytown's Kim Dokja*
 
-i like writing too !
+<img width="300" src="https://media1.tenor.com/m/DFi3gVG4p5MAAAAd/ibara-saegusa.gif)" alt="divider">
 
-i'm really sensitive and i have undisclosed issues that i often supress , do be nice to me and forward as possible ..
+#### info ( aka about me )
+usually offtab so please w2i all times , i sit with my friends often , friend requests are very selective 
+
+currently into project moon , ensemble stars , omniscient reader's viewpoint and **boboiboy** 
+
+i am agender and in a qpr with my partner *'autumn'* 
+
+there are times i will use we / us on myself
+
+i struggle with feelings , identity and memories so it may cause unwanted situations , that i will apologize for
+
+more stuff in links , if you want to look at them 
+
+#### interactions ( read before you interact )
+no dni , i block / hide freely , inspo or copying i don't really care
+
+minors iwc even if i'm close with you , all fandoms iwc unless friends , roleplays are friends only
+
+c+h heavily encouraged even with dni or its adjacents
+
+be kind to me and especially my friends , that's all
+
+<img width="300" src="https://static.wikia.nocookie.net/ensemble-stars/images/f/f4/Ibara_Saegusa_Bkubstars.png/revision/latest?cb=20210524093454" alt="divider">
+
+## mandantory subaiba collection 
+<img width="120" src="https://pbs.twimg.com/media/GGY9OJmaUAAvcQG?format=jpg&name=large" alt="by lee">
+<img width="120" src="https://pbs.twimg.com/media/HZO_UECaQAIcdA0?format=jpg&name=large" alt="by lee"> 
+<img width="120" src="https://pbs.twimg.com/media/HZO_U17acAAOSVc?format=jpg&name=medium" alt="by livaleyy">
+<img width="120" src="https://pbs.twimg.com/media/GLGjg7-aUAEeMu2?format=jpg&name=small" alt="by lovepukes"> 
+<img width="120" src="https://pbs.twimg.com/media/HIfsMScbQAAZbHF?format=jpg&name=medium" alt="by subaibatimely">
+<img width="120" src="https://pbs.twimg.com/media/HJ1oH-CW0AACrLK?format=jpg&name=large" alt="nyansous twt">
+<img width="120" src="https://subaiba.carrd.co/assets/images/image01.jpg?v=543c792f" alt="tomiyolka_wan">
+
+*credits : first and second ( lee oomf ) , third ( livaleyy on insta / valey oomf ) , fourth ( lovepukes / loversdissect twt ) , fifth ( my edit ) , sixth ( nyansous twt ) , seventh ( tomiyolka_wan twt )*
+
+![](https://komarev.com/ghpvc/?username=applemorph&label=apples&color=red&style=plastic)
+
+</div>
+
