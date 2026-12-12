@@ -5,7 +5,7 @@
 ### hi hi ^w^ !!
 
 **apple / ajax . any / all / ask  . 19 / 07**  
-*ponytown's Kim Dokja* ( ponytowns-rewards , pt-everypony )
+*ponytown's Kim Dokja* ( ponytowns-rewards , pt-everypony , pt-fandom )
 
 <img width="300" src="https://media1.tenor.com/m/DFi3gVG4p5MAAAAd/ibara-saegusa.gif)" alt="divider">
 
