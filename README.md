@@ -33,6 +33,8 @@ be kind to me and especially my friends , that's all
 
 <img width="300" src="https://static.wikia.nocookie.net/ensemble-stars/images/f/f4/Ibara_Saegusa_Bkubstars.png/revision/latest?cb=20210524093454" alt="divider">
 
+![](https://komarev.com/ghpvc/?username=applemorph&label=apples&color=red&style=plastic)
+
 ## mandatory subaiba collection ( with credits )
 <img width="120" src="https://pbs.twimg.com/media/GGY9OJmaUAAvcQG?format=jpg&name=large" alt="by lee">
 <img width="120" src="https://pbs.twimg.com/media/HZO_UECaQAIcdA0?format=jpg&name=large" alt="by lee"> 
@@ -46,8 +48,6 @@ be kind to me and especially my friends , that's all
 
 
 *credits : first and second ( lee oomf ) , third ( livaleyy on insta / valey oomf ) , fourth ( lovepukes / loversdissect twt ) , fifth ( my edit ) , sixth ( nyansous twt ) , seventh ( tomiyolka_wan twt ) , eight ( poly_kiseki twt - also a huge subaiba content maker back then ) , ninth ( engstars )*
-
-![](https://komarev.com/ghpvc/?username=applemorph&label=apples&color=red&style=plastic)
 
 </div>
 
