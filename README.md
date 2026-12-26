@@ -31,7 +31,8 @@ c+h heavily encouraged even with dni or its adjacents
 
 be kind to me and especially my friends , that's all
 
-<img width="300" src="https://static.wikia.nocookie.net/ensemble-stars/images/f/f4/Ibara_Saegusa_Bkubstars.png/revision/latest?cb=20210524093454" alt="divider">
+<img width="400" src="https://pbs.twimg.com/media/HadMsKRaYAALCrZ?format=jpg&name=large" alt="divider">
+
 
 ![](https://komarev.com/ghpvc/?username=applemorph&label=apples&color=red&style=plastic)
 
