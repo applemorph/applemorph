@@ -32,8 +32,8 @@ c+h heavily encouraged even with dni or its adjacents
 be kind to me and especially my friends , that's all
 
 <p align="center">
-  <a href="https://spotify-github-profile.kittinanx.com/api/view?uid=31mwmhus2orbsycjfrxms4tc2qd4&redirect=true">
-    <img src="https://spotify-github-profile.kittinanx.com/api/view?uid=31mwmhus2orbsycjfrxms4tc2qd4&cover_image=true&theme=novatorem&show_offline=true&background_color=333333&interchange=false&profanity=false&hide_remaster=false&bar_color=735e87&bar_color_cover=false">
+  <a href="https://github.com/kittinan/spotify-github-profile">
+    <img src="https://spotify-github-profile.kittinanx.com/api/view?uid=31mwmhus2orbsycjfrxms4tc2qd4&cover_image=true&theme=novatorem&show_offline=true&background_color=5c5c5c&interchange=true&profanity=true&hide_remaster=false&bar_color=9775ae&bar_color_cover=false">
   </a>
 </p>
 
