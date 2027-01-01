@@ -31,8 +31,11 @@ c+h heavily encouraged even with dni or its adjacents
 
 be kind to me and especially my friends , that's all
 
-<img width="400" src="https://pbs.twimg.com/media/HadMsKRaYAALCrZ?format=jpg&name=large" alt="divider">
-
+<p align="center">
+  <a href="https://spotify-github-profile.kittinanx.com/api/view?uid=31mwmhus2orbsycjfrxms4tc2qd4&redirect=true">
+    <img src="https://spotify-github-profile.kittinanx.com/api/view?uid=31mwmhus2orbsycjfrxms4tc2qd4&cover_image=true&theme=novatorem&show_offline=true&background_color=333333&interchange=false&profanity=false&hide_remaster=false&bar_color=735e87&bar_color_cover=false">
+  </a>
+</p>
 
 ![](https://komarev.com/ghpvc/?username=applemorph&label=apples&color=red&style=plastic)
 
@@ -46,9 +49,10 @@ be kind to me and especially my friends , that's all
 <img width="120" src="https://subaiba.carrd.co/assets/images/image01.jpg?v=543c792f" alt="tomiyolka_wan">
 <img width="120" src="https://pbs.twimg.com/media/GNpzL12a0AIhcxE?format=jpg&name=large" alt="poly_kiseki">
 <img width="120" src="https://pbs.twimg.com/media/Gf9ccWnaoAAlxkv?format=jpg&name=large" alt="official">
+<img width=120 src=https://pbs.twimg.com/media/Ha4H50xboAEdLKB?format=jpg&name=4096x4096>
 
 
-*credits : first and second ( lee oomf ) , third ( livaleyy on insta / valey oomf ) , fourth ( lovepukes / loversdissect twt ) , fifth ( my edit ) , sixth ( nyansous twt ) , seventh ( tomiyolka_wan twt ) , eight ( poly_kiseki twt - also a huge subaiba content maker back then ) , ninth ( engstars )*
+*credits : first and second ( lee oomf ) , third ( livaleyy on insta / valey oomf ) , fourth ( lovepukes / loversdissect twt ) , fifth ( my edit ) , sixth ( nyansous twt ) , seventh ( tomiyolka_wan twt ) , eight ( poly_kiseki twt - also a huge subaiba content maker back then ) , ninth ( engstars ) , tenth ( jpstars 2026-7 countdown )*
 
 </div>
 
